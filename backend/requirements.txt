@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+psycopg2-binary
+python-multipart
+pydantic
+pydantic-settings
+alembic
+pymupdf
+requests
+python-jose[cryptography]
+passlib[bcrypt]
